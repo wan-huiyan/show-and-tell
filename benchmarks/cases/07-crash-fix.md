@@ -16,4 +16,4 @@ Plan: go to 100% on Thursday if the rate stays below 0.6%.
 
 ## Summary
 
-Our last update made the app crash about five times more often for users. We found the cause, a clash when opening the camera on older Android phones, and released a fix. The fix is now out to everyone on Android and crashes are back to normal. People who were hit lost their posts. About 30% of Android users are on the affected versions.
+Our last update made the app crash about five times more often for users. We think the cause is a clash when opening the camera on older Android phones, and we released a fix. In the first two days, people with the fix crashed about a quarter as often as those without it. The fix is now out to everyone on Android and crashes are back to normal. People who were hit lost their posts. About 30% of Android users are on the affected versions.

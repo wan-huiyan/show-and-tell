@@ -15,7 +15,7 @@ import subprocess
 import sys
 import tempfile
 
-from validate import load
+from validate import load, main as validate
 
 HERE = pathlib.Path(__file__).resolve().parent
 MODEL = "sonnet"
@@ -48,6 +48,9 @@ def batch(prompts):
 def main():
     if not shutil.which("claude"):
         print("could not run: the claude command is not installed")
+        return 2
+    if validate() != 0:
+        print("could not run: fix the cases and the answer key first")
         return 2
     _, cases = load()
     names = sorted(cases)

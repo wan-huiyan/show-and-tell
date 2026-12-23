@@ -14,4 +14,4 @@ Estimated compute cost saving: around 40%, based on list prices, not yet on a re
 
 ## Summary
 
-The nightly sales report often misses its 06:00 deadline: 6 times in the last 30 nights. Most of the time goes on rebuilding 90 days of data when only 3 days can change. We have fixed this by rebuilding only the recent days. The job now takes about an hour, and in our trial the results were identical to the old method. It will also cut compute costs by 40%.
+The nightly sales report often misses its 06:00 deadline: 6 times in the last 30 nights. Most of the time goes on rebuilding 90 days of data when only 3 days can change. We have fixed this by rebuilding only the recent days. In our trial it took between 1 h 05 and 1 h 30, and the results were close to those of the old method. We would still rebuild everything once a week. It will also cut compute costs by 40%.

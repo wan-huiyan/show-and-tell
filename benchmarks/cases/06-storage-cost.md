@@ -16,4 +16,4 @@ Customer documents are not affected.
 
 ## Summary
 
-Our storage bill grew from 2,400 to 3,900 dollars a month, and the old upload logs are the whole reason. We want to move logs older than 90 days into cheaper cold storage, which will save about 900 dollars every month. Nothing gets deleted. The catch: getting an old log back takes 12 hours and costs a fee. We rarely need them: 3 times a week or less.
+Our storage bill grew from 2,400 to 3,900 dollars a month, and the old upload logs are the whole reason. We want to move logs older than 90 days into cheaper cold storage, which would save about 900 dollars a month at list prices. Nothing gets deleted. The catch: getting an old log back can take up to 12 hours and costs a fee. We rarely need them: 3 times a week or less.

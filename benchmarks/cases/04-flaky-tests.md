@@ -16,4 +16,4 @@ Build time did not change.
 
 ## Summary
 
-Almost a quarter of our failed builds were false alarms: they passed on a second try. We traced 31 unreliable tests. Most of them waited a fixed two seconds and broke when the machine was busy. We rewrote the worst 12 to wait for the work to finish, and that has solved the problem for them for good. We also checked and these false alarms never hid a real bug.
+Almost a quarter of our failed builds were false alarms: they passed on a second try. We found 31 unreliable tests. Most of them waited a fixed two seconds and broke when the machine was busy. We rewrote 12 of them to wait for the work to finish, and that has solved the problem for them for good. We also checked and these false alarms never hid a real bug.

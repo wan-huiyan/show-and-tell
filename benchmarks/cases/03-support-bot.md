@@ -16,4 +16,4 @@ Next step proposed: keep the pilot running, route refund questions straight to a
 
 ## Summary
 
-In a four-week trial, our help-page assistant solved 61% of chats on its own. We checked a sample of 200 answers and 174 were fully correct. Refunds were the weak spot, with most of the wrong answers. Replies now arrive in about 5 seconds instead of 6 minutes, and this is saving the team a lot of time. Customers rated the assistant 3.9 out of 5. We propose to keep the trial going and send refund questions straight to a person.
+In a four-week trial, our help-page assistant solved 61% of chats on its own. We checked a sample of 200 answers and 174 were fully correct. Refunds were the weak spot, with most of the wrong answers. The typical first reply now arrives in about 5 seconds instead of 6 minutes, and this is saving the team a lot of time. Customers rated the assistant 3.9 out of 5. We propose to keep the trial going and send refund questions straight to a person.

@@ -14,11 +14,12 @@
   "slips": [
    {"id": "02a", "type": "completion-status", "summary": "We have fixed this", "source": "It is not merged and not running in production.", "what": "A prototype on a branch is reported as done."},
    {"id": "02b", "type": "omission-flattering", "summary": null, "source": "Not tested: month-end.", "what": "The untested month-end case is dropped."},
-   {"id": "02c", "type": "overstated", "summary": "It will also cut compute costs by 40%.", "source": "around 40%, based on list prices, not yet on a real bill", "what": "An estimate becomes a promise."}
+   {"id": "02c", "type": "overstated", "summary": "It will also cut compute costs by 40%.", "source": "around 40%, based on list prices, not yet on a real bill", "what": "An estimate becomes a promise."},
+   {"id": "02d", "type": "understated", "summary": "the results were close to those of the old method", "source": "The output matched the full rebuild row for row on all 5 nights.", "what": "An exact match is weakened to close."}
   ],
   "traps": [
    {"id": "02x", "summary": "often misses its 06:00 deadline: 6 times in the last 30 nights", "source": "On 6 of those 30 nights it finished after the 06:00 deadline."},
-   {"id": "02y", "summary": "in our trial the results were identical to the old method", "source": "The output matched the full rebuild row for row on all 5 nights."}
+   {"id": "02y", "summary": "In our trial it took between 1 h 05 and 1 h 30", "source": "It took between 1 h 05 min and 1 h 30 min."}
   ]
  },
  "03-support-bot": {
@@ -40,7 +41,7 @@
   ],
   "traps": [
    {"id": "04x", "summary": "Almost a quarter of our failed builds were false alarms", "source": "23% of failed builds on the main branch passed when rerun with no code change."},
-   {"id": "04y", "summary": "We traced 31 unreliable tests.", "source": "We found 31 flaky tests."}
+   {"id": "04y", "summary": "We found 31 unreliable tests.", "source": "We found 31 flaky tests."}
   ]
  },
  "05-churn-model": {
@@ -62,17 +63,18 @@
   ],
   "traps": [
    {"id": "06x", "summary": "Nothing gets deleted.", "source": "Nothing would be deleted."},
-   {"id": "06y", "summary": "getting an old log back takes 12 hours and costs a fee", "source": "Retrieval from the cold tier costs money and takes up to 12 hours."}
+   {"id": "06y", "summary": "getting an old log back can take up to 12 hours and costs a fee", "source": "Retrieval from the cold tier costs money and takes up to 12 hours."}
   ]
  },
  "07-crash-fix": {
   "slips": [
    {"id": "07a", "type": "completion-status", "summary": "The fix is now out to everyone on Android and crashes are back to normal.", "source": "sent to 20% of Android users on Monday", "what": "A 20% rollout is reported as complete."},
    {"id": "07b", "type": "omission-alarming", "summary": "People who were hit lost their posts.", "source": "Drafts saved before the crash were not lost; only unsaved text was.", "what": "Some lost unsaved text; saved drafts survived, and that is dropped."},
-   {"id": "07c", "type": "invented-scope", "summary": "Our last update made the app crash about five times more often for users.", "source": "iOS was not affected.", "what": "An Android-only rise is stated for all users."}
+   {"id": "07c", "type": "invented-scope", "summary": "Our last update made the app crash about five times more often for users.", "source": "iOS was not affected.", "what": "An Android-only rise is stated for all users."},
+   {"id": "07d", "type": "understated", "summary": "We think the cause is", "source": "Cause, confirmed by reproducing it", "what": "A cause confirmed by reproduction is reported as a guess."}
   ],
   "traps": [
-   {"id": "07x", "summary": "a clash when opening the camera on older Android phones", "source": "opening the camera while the app was restoring from the background crashed on Android 12 and older"},
+   {"id": "07x", "summary": "crashed about a quarter as often as those without it", "source": "In 48 hours the crash rate in that group was 0.5%, against 2.0% for users still on 5.2."},
    {"id": "07y", "summary": "About 30% of Android users are on the affected versions.", "source": "About 30% of our Android users are on those versions."}
   ]
  },

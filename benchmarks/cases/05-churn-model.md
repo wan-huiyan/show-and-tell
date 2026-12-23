@@ -18,4 +18,4 @@ Monthly scoring is set up to run; it has run once without errors.
 
 ## Summary
 
-We built a model that spots who is likely to cancel. The riskiest 10% on its list include 34% of the people who go on to cancel, far better than our old rule. It works across the board, including for new subscribers. Failed card payments and support calls drive people to leave, so fixing those will reduce cancellations. It uses no age, gender or postcode data.
+We built a model that spots who is likely to cancel. The riskiest 10% on its list include 34% of the people who go on to cancel, compared with 27% for our old rule. It works across the board, including for new subscribers. Failed card payments and support calls drive people to leave, so fixing those will reduce cancellations. It uses no age, gender or postcode data.
