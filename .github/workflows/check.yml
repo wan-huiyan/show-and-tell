@@ -28,6 +28,9 @@ jobs:
       - name: the benchmark answer key matches its cases
         run: python3 benchmarks/validate.py
 
+      - name: the benchmark scripts stop on damaged input
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
+
       - name: plugin copy is in sync with the root skill
         run: |
           ./sync-plugin.sh

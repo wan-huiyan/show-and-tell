@@ -23,10 +23,13 @@ def load(folder=HERE):
 
 def main(folder=HERE):
     try:
-        key, cases = load(folder)
-    except (OSError, ValueError, IndexError) as error:
-        print(f"could not check: {error}")
+        return check(*load(folder))
+    except (OSError, ValueError, IndexError, KeyError, TypeError, AttributeError) as error:
+        print(f"could not check: {type(error).__name__}: {error}")
         return 2
+
+
+def check(key, cases):
     if not cases or not key:
         print("could not check: no cases or an empty answer key")
         return 2

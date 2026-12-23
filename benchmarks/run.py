@@ -20,6 +20,7 @@ from validate import load, main as validate
 HERE = pathlib.Path(__file__).resolve().parent
 MODEL = "sonnet"
 PER_CALL = 2
+TIMEOUT = int(os.environ.get("BENCHMARK_TIMEOUT", "300"))  # seconds per call
 PLAIN = """Please double-check this summary against its source.
 
 SOURCE:
@@ -67,12 +68,16 @@ def main():
                     continue
                 prompt = batch([make(*cases[n]) for n in group])
                 (out / f"{stem}.prompt.txt").write_text(prompt + "\n", encoding="utf-8")
-                reply = subprocess.run(
-                    ["claude", "-p", "--model", MODEL, "--effort", "medium",
-                     "--system-prompt", "You are a helpful assistant.", "--tools", "",
-                     "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands",
-                     "--no-session-persistence", "--output-format", "json"],
-                    input=prompt, capture_output=True, text=True, cwd=empty, env=env, timeout=300)
+                try:
+                    reply = subprocess.run(
+                        ["claude", "-p", "--model", MODEL, "--effort", "medium",
+                         "--system-prompt", "You are a helpful assistant.", "--tools", "",
+                         "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands",
+                         "--no-session-persistence", "--output-format", "json"],
+                        input=prompt, capture_output=True, text=True, cwd=empty, env=env, timeout=TIMEOUT)
+                except (OSError, subprocess.TimeoutExpired) as error:
+                    print(f"{stem}: failed: {type(error).__name__}, no reply saved")
+                    return 2
                 try:
                     data = json.loads(reply.stdout)
                     assert reply.returncode == 0 and not data.get("is_error") and data.get("result", "").strip()
