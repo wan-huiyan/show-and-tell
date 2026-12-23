@@ -22,6 +22,12 @@ jobs:
           git fetch --no-tags origin main
           python3 tests/check_versions.py --against origin/main
 
+      - name: the skill description is within the 1,024-character limit
+        run: python3 tests/check_description.py
+
+      - name: the benchmark answer key matches its cases
+        run: python3 benchmarks/validate.py
+
       - name: plugin copy is in sync with the root skill
         run: |
           ./sync-plugin.sh

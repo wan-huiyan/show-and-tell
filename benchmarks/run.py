@@ -74,7 +74,11 @@ def main():
                     data = json.loads(reply.stdout)
                     assert reply.returncode == 0 and not data.get("is_error") and data.get("result", "").strip()
                 except (ValueError, AssertionError):
-                    print(f"{stem}: failed (exit {reply.returncode}): {(reply.stdout or reply.stderr)[:400]}")
+                    try:
+                        why = json.loads(reply.stdout)["result"]
+                    except (ValueError, KeyError, TypeError):
+                        why = reply.stdout or reply.stderr
+                    print(f"{stem}: failed (exit {reply.returncode}): {str(why)[:400]}")
                     return 2
                 usage = data.get("usage", {})
                 record = {"cases": group, "models": sorted(data.get("modelUsage", {})),

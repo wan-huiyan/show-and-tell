@@ -1,5 +1,7 @@
 # Benchmark: does the fact-verifier beat "please double-check this"?
 
+**Status: not run yet. There are no results, and nothing here shows that the verifier does better.**
+
 Ten short source and summary pairs. **All are invented**: no real product, company or data.
 The summaries carry 30 planted slips (`answer-key.json`): claims that overstate, understate,
 swap or invent something, and material facts left out. They also carry 20 traps, which are

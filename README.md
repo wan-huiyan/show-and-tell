@@ -78,20 +78,20 @@ It also fires on phrases like *"make this readable,"* *"so my team can understan
 
 ## 📦 Installation
 
-**Git clone (always works):**
-
-```bash
-git clone https://github.com/wan-huiyan/show-and-tell.git ~/.claude/skills/show-and-tell
-```
-
-That's it — Claude Code reads `~/.claude/skills/show-and-tell/SKILL.md` on the next session and the skill is live.
-
 **Plugin install (Claude Code marketplace):**
 
 ```bash
 /plugin marketplace add wan-huiyan/show-and-tell
 /plugin install show-and-tell@wan-huiyan-show-and-tell
 ```
+
+**Or git clone:**
+
+```bash
+git clone https://github.com/wan-huiyan/show-and-tell.git ~/.claude/skills/show-and-tell
+```
+
+Claude Code reads `~/.claude/skills/show-and-tell/SKILL.md` on the next session and the skill is live.
 
 **Cursor (2.4+):**
 
@@ -146,6 +146,10 @@ Finding (a pilot, not a proof): careful prompting is already good. The skill's *
 
 ---
 
+A larger test against a plain "please double-check this" prompt, with planted slips and an answer key, is set up in [`benchmarks/`](benchmarks/). **It has not been run yet**, so there is no result to quote.
+
+---
+
 ## 🚧 Limitations
 
 Honesty box for the skill itself (of course it has one):
@@ -193,6 +197,8 @@ Honesty box for the skill itself (of course it has one):
 ---
 
 ## 📜 Version History
+
+- **v2.5.1** (2026-12-23) — **the skill description was over the 1,024-character limit** (1,516). It is now shorter and keeps the same trigger phrases; nothing else in the skill changed. The README lists the plugin install first. New: a `benchmarks/` folder with ten invented source and summary pairs, planted slips and an answer key, **not run yet**, and two CI checks (description length, answer key matches the cases).
 
 - **v2.5.0** (2026-11-04) — **pictures first, far fewer words, motion where the point is a change.** Reports were still too wordy and their one optional figure drew the metaphor's setting (a chef in a kitchen) instead of the finding.
   - **A word budget, enforced.** `check_html.py` now fails a page with more than 60 visible words in the hero or any section, or more than 350 on the page. Collapsed engineer's notes, tables, SVG and the footer don't count; the honesty box does and is never collapsed. The old template fails it (568 words); the new one passes.

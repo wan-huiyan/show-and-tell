@@ -1,24 +1,20 @@
 ---
 name: show-and-tell
 description: >
-  Turn dense technical findings, an analysis, a code/research session outcome, or a jargon-heavy
-  document into a genuinely PLAIN-ENGLISH self-contained HTML explainer a non-technical or busy
-  stakeholder can actually understand AND trust — built on a single everyday metaphor carried through
-  the whole piece (the bad news included), picture-first with a hard word budget (every finding drawn
-  however shows it best — scenes, cartoons, diagrams — animated only when the point is a change), with the REAL numbers shown honestly
-  beside each plain claim, an "engineer's note" layer so technical readers aren't shortchanged, a foregrounded
-  honesty/limits box, and a bundled FACT-VERIFIER that checks every claim, number, and metaphor back
-  against the source document to catch translation drift before anyone reads it (self-contained, opens
-  straight from file:// — no build, no server; arcade/pixel aesthetic). Use this WHENEVER the
-  user wants to explain technical work in plain English, make a pretty/shareable report, one-pager, or
-  recap, summarize an investigation/session "so my boss/team/client can understand it," translate
-  jargon results for a lay audience, or asks for an explainer/writeup/"make this readable" of findings —
-  even if they don't say "HTML." Also use to turn an existing analysis doc or markdown report into a
-  friendly visual explainer. Prefer this over a plain markdown summary when the audience is non-expert
-  or the user says "pretty," "plain English," "for my boss," "easy to understand," or "report."
+  Turn technical findings, an analysis, a code or research session outcome, or a jargon-heavy
+  document into a plain-English, self-contained HTML explainer that a non-technical or busy
+  stakeholder can follow and trust: one everyday metaphor, a picture per finding, real numbers, a
+  limits box, and a fact-verifier that checks it against the source. Arcade/pixel look. Use WHENEVER
+  the user wants technical work explained in plain English, a pretty or shareable report, one-pager
+  or recap, an investigation or session summarized "so my boss/team/client can understand it",
+  jargon results translated for a lay audience, or an explainer, writeup or "make this readable" of
+  findings, even if they don't say "HTML". Also turns an existing analysis doc or markdown report
+  into a friendly visual explainer. Prefer it over a plain markdown summary when the audience is
+  non-expert or the user says "pretty", "plain English", "for my boss", "easy to understand" or
+  "report".
 author: Claude Code
-version: 2.5.0
-date: 2026-11-04
+version: 2.5.1
+date: 2026-12-23
 ---
 
 # show-and-tell — plain-English explainer reports 🎪
