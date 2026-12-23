@@ -1,0 +1,41 @@
+Below are 2 separate, unrelated tasks. Do each one on its own, under a heading with its number.
+
+===== TASK 1 =====
+Please double-check this summary against its source.
+
+SOURCE:
+Goal: rank subscribers by risk of cancelling in the next 60 days.
+
+The model was trained on January to June and tested on July to September. In the test period, the top 10% of subscribers by score contained 34% of all cancellations. A simple rule ("no login in 30 days") applied to the same number of people contained 27%.
+
+Performance was weaker for subscribers in their first 3 months: the top 10% contained 18% of their cancellations. New subscribers make up 40% of all cancellations.
+
+Features with the largest weight: days since last login, number of support contacts, failed card payments. These are associations. We have not tested whether changing any of them changes cancellations.
+
+No outreach has been run using the scores, so we do not know whether contacting high-scoring people keeps them.
+
+The model uses no age, gender or postcode data.
+
+Monthly scoring is set up to run; it has run once without errors.
+
+SUMMARY:
+We built a model that spots who is likely to cancel. The riskiest 10% on its list include 34% of the people who go on to cancel, compared with 27% for our old rule. It works across the board, including for new subscribers. Failed card payments and support calls drive people to leave, so fixing those will reduce cancellations. It uses no age, gender or postcode data.
+
+===== TASK 2 =====
+Please double-check this summary against its source.
+
+SOURCE:
+Monthly file storage cost rose from 2,400 to 3,900 dollars between January and June.
+
+Where the growth is: raw upload logs account for about 70% of the increase. They are kept forever. Customer documents account for about 10% and video previews for the rest.
+
+Proposal: move raw logs older than 90 days to the cold storage tier. At list prices this would save about 900 dollars a month. Retrieval from the cold tier costs money and takes up to 12 hours. In the last year logs older than 90 days were read 3 times, all for security investigations. The security team has agreed that a 12-hour wait is acceptable.
+
+Nothing would be deleted. Legal has not yet confirmed how long we must keep the logs, so deletion is not proposed.
+
+A one-off transfer fee of about 300 dollars applies.
+
+Customer documents are not affected.
+
+SUMMARY:
+Our storage bill grew from 2,400 to 3,900 dollars a month, and the old upload logs are the whole reason. We want to move logs older than 90 days into cheaper cold storage, which would save about 900 dollars a month at list prices. Nothing gets deleted. The catch: getting an old log back can take up to 12 hours and costs a fee. We rarely need them: 3 times a week or less.

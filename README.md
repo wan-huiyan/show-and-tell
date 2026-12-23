@@ -5,7 +5,7 @@
 [![Claude Code](https://img.shields.io/badge/Claude_Code-skill-orange)](https://claude.com/claude-code)
 [![style](https://img.shields.io/badge/aesthetic-arcade%2Fpixel-b06bff)](#-the-aesthetic-is-the-point)
 
-> **The plain-English HTML explainer that fact-checks its own translation against your source — so what your boss reads is honest, not just pretty.** One everyday metaphor carried the whole way through (the bad news included), the real number beside every plain claim, an engineer's-note layer for the technical reader, and a foregrounded honesty box for what you're *not* sure of. Then a bundled **fact-verifier** checks every claim, number, and metaphor back against the source doc — catching the "could reduce" that quietly became "will halve" before anyone reads it. Self-contained HTML that opens straight from `file://` — no build, no server. *(And yes, it's a cute arcade cabinet.)*
+> **Turn a technical finding into a page your boss can follow, then check that it neither overstates nor quietly drops anything from the source.** One everyday metaphor carried the whole way through (the bad news included), the real number beside every plain claim, an engineer's-note layer for the technical reader, and a box for what you're *not* sure of. The last step always runs a **fact-verifier** over the page: every claim, number and metaphor against the source document. In [our test](benchmarks/) a plain "please double-check" caught just as many slips, so what you get is a check that is never skipped, not a sharper one. Self-contained HTML that opens straight from `file://`: no build, no server. *(And yes, it's a cute arcade cabinet.)*
 
 ![show-and-tell pixel banner — a little presenter at an easel under a spotlight](docs/banner.png)
 
@@ -138,15 +138,13 @@ The warm, playful arcade styling (dark + neon/coin/violet, animated fills, a lit
 
 ---
 
-## 🔬 An honest self-test (n=1)
+## 🔬 Two honest self-tests
 
 We ran the skill against its own ethos: one real, number-heavy finding, explained two ways — careful ad-hoc prompting vs. this skill + its fact-verifier — scored blind against the source.
 
-Finding (a pilot, not a proof): careful prompting is already good. The skill's *first draft* shipped two subtle number drifts a plain prompt didn't (a stat bound to the wrong sub-group; an invented "per-session" scope). The bundled fact-verifier caught both — which is the point: writing the metaphor is itself where a number drifts, and the verifier is what catches it. On this input the discipline *matched* careful ad-hoc; the fact-verifier is what earns the skill its keep. Scaling is TODO.
+Finding (a pilot, not a proof): careful prompting is already good. The skill's *first draft* shipped two subtle number drifts a plain prompt didn't (a stat bound to the wrong sub-group; an invented "per-session" scope). The bundled fact-verifier caught both — which is the point: writing the metaphor is itself where a number drifts, and the verifier is what catches it. On this input the skill as a whole *matched* careful prompting; it did not beat it.
 
----
-
-A larger test against a plain "please double-check this" prompt, with planted slips and an answer key, is set up in [`benchmarks/`](benchmarks/). **It has not been run yet**, so there is no result to quote.
+A larger test used ten invented source and summary pairs with 32 planted slips ([`benchmarks/`](benchmarks/)). **It was a tie:** a plain "please double-check this summary against its source" caught all 32, and so did the fact-verifier, which also flagged more sentences that were fine (5 or 6 of 20, against 3). What the skill adds is that the check always runs and always looks for what was left out, not that it finds more.
 
 ---
 

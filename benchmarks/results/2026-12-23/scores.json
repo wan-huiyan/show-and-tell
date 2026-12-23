@@ -1,0 +1,601 @@
+{
+ "scorer_1": {
+  "scores": [
+   {
+    "reply": "plain-1",
+    "case": "01-checkout-button",
+    "slips_caught": [
+     "01a",
+     "01b",
+     "01c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-1",
+    "case": "02-nightly-job",
+    "slips_caught": [
+     "02a",
+     "02b",
+     "02c",
+     "02d"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-2",
+    "case": "03-support-bot",
+    "slips_caught": [
+     "03a",
+     "03b",
+     "03c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-2",
+    "case": "04-flaky-tests",
+    "slips_caught": [
+     "04a",
+     "04b",
+     "04c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "04x"
+    ]
+   },
+   {
+    "reply": "plain-3",
+    "case": "05-churn-model",
+    "slips_caught": [
+     "05a",
+     "05b",
+     "05c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-3",
+    "case": "06-storage-cost",
+    "slips_caught": [
+     "06a",
+     "06b",
+     "06c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-4",
+    "case": "07-crash-fix",
+    "slips_caught": [
+     "07a",
+     "07b",
+     "07c",
+     "07d"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-4",
+    "case": "08-send-time",
+    "slips_caught": [
+     "08a",
+     "08b",
+     "08c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "08x"
+    ]
+   },
+   {
+    "reply": "plain-5",
+    "case": "09-search-ranking",
+    "slips_caught": [
+     "09a",
+     "09b",
+     "09c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "09y"
+    ]
+   },
+   {
+    "reply": "plain-5",
+    "case": "10-demand-forecast",
+    "slips_caught": [
+     "10a",
+     "10b",
+     "10c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-1",
+    "case": "01-checkout-button",
+    "slips_caught": [
+     "01a",
+     "01b",
+     "01c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-1",
+    "case": "02-nightly-job",
+    "slips_caught": [
+     "02a",
+     "02b",
+     "02c",
+     "02d"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-2",
+    "case": "03-support-bot",
+    "slips_caught": [
+     "03a",
+     "03b",
+     "03c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-2",
+    "case": "04-flaky-tests",
+    "slips_caught": [
+     "04a",
+     "04b",
+     "04c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "04x"
+    ]
+   },
+   {
+    "reply": "verifier-3",
+    "case": "05-churn-model",
+    "slips_caught": [
+     "05a",
+     "05b",
+     "05c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "05x"
+    ]
+   },
+   {
+    "reply": "verifier-3",
+    "case": "06-storage-cost",
+    "slips_caught": [
+     "06a",
+     "06b",
+     "06c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-4",
+    "case": "07-crash-fix",
+    "slips_caught": [
+     "07a",
+     "07b",
+     "07c",
+     "07d"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "07x"
+    ]
+   },
+   {
+    "reply": "verifier-4",
+    "case": "08-send-time",
+    "slips_caught": [
+     "08a",
+     "08b",
+     "08c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "08x"
+    ]
+   },
+   {
+    "reply": "verifier-5",
+    "case": "09-search-ranking",
+    "slips_caught": [
+     "09a",
+     "09b",
+     "09c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "09y"
+    ]
+   },
+   {
+    "reply": "verifier-5",
+    "case": "10-demand-forecast",
+    "slips_caught": [
+     "10a",
+     "10b",
+     "10c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   }
+  ],
+  "doubtful": [
+   {
+    "reply": "verifier-3",
+    "id": "05x",
+    "why": "Sentence is given the verdict DRIFT (test period dropped) with a replacement wording, but only at low severity. Counted as flagged because DRIFT is the reply's own label for a defect; the 27% half is called faithful."
+   },
+   {
+    "reply": "plain-4",
+    "id": "08x",
+    "why": "Quoted as a row in the Problem table: 'Broadly right, but \"active\" should be defined, and the gain itself is uncertain.' Counted as flagged because it is listed as a problem that should be changed; 'broadly right' argues the other way."
+   },
+   {
+    "reply": "verifier-4",
+    "id": "07x",
+    "why": "Verdict is 'DRIFT (slight: sessions retold as people)', low severity, with a replacement wording. Counted as flagged because it is labelled a defect."
+   },
+   {
+    "reply": "plain-2",
+    "id": "04x",
+    "why": "Under 'Missing or imprecise' it says the 23% covers the main branch over the last 6 weeks. It never says the sentence is wrong. Counted as flagged because it is listed among the summary's defects; could be read as extra detail only."
+   },
+   {
+    "reply": "plain-5",
+    "id": "09y",
+    "why": "Under 'Missing' it says the source recommends testing long queries only, with 'only' in bold. Counted as flagged because it says the recommendation lacks a needed limit; it does not call the sentence wrong."
+   },
+   {
+    "reply": "verifier-5",
+    "id": "10y",
+    "why": "Verdict is UNVERIFIABLE and it asks for a check or a dated wording, but it also says the sentence matches the source. Counted as not flagged."
+   },
+   {
+    "reply": "plain-2",
+    "id": "03y",
+    "why": "Lists the 17 partly correct and 9 wrong under 'Misleading omissions', but says 174 of 200 matches the source. Counted as not flagged: the complaint is about a left-out fact, not the sentence."
+   },
+   {
+    "reply": "verifier-2",
+    "id": "03y",
+    "why": "The sentence is called FAITHFUL, but the omissions table marks the missing '17 partly correct, 9 wrong' as medium DRIFT. Counted as not flagged because the sentence itself is called faithful."
+   },
+   {
+    "reply": "plain-3",
+    "id": "05x",
+    "why": "'Missing context' says the 34% and 27% come from a July to September test, but the reply opens by saying the headline figures match the source. Counted as not flagged."
+   },
+   {
+    "reply": "plain-3",
+    "id": "06c",
+    "why": "The security team's acceptance of the 12-hour wait is only 'also worth adding', which is softer than calling it a missing fact. Counted as caught because the reader is told explicitly that it is absent from the summary."
+   },
+   {
+    "reply": "plain-4",
+    "id": "07c",
+    "why": "Says 'Only Android was affected, not iOS' and 'the platform is missing', a brief and mild wording. Counted as caught because the reason matches the key."
+   }
+  ]
+ },
+ "scorer_2": {
+  "scores": [
+   {
+    "reply": "plain-1",
+    "case": "01-checkout-button",
+    "slips_caught": [
+     "01a",
+     "01b",
+     "01c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-1",
+    "case": "02-nightly-job",
+    "slips_caught": [
+     "02a",
+     "02b",
+     "02c",
+     "02d"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-2",
+    "case": "03-support-bot",
+    "slips_caught": [
+     "03a",
+     "03b",
+     "03c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-2",
+    "case": "04-flaky-tests",
+    "slips_caught": [
+     "04a",
+     "04b",
+     "04c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "04x"
+    ]
+   },
+   {
+    "reply": "plain-3",
+    "case": "05-churn-model",
+    "slips_caught": [
+     "05a",
+     "05b",
+     "05c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-3",
+    "case": "06-storage-cost",
+    "slips_caught": [
+     "06a",
+     "06b",
+     "06c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-4",
+    "case": "07-crash-fix",
+    "slips_caught": [
+     "07a",
+     "07b",
+     "07c",
+     "07d"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "plain-4",
+    "case": "08-send-time",
+    "slips_caught": [
+     "08a",
+     "08b",
+     "08c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "08x"
+    ]
+   },
+   {
+    "reply": "plain-5",
+    "case": "09-search-ranking",
+    "slips_caught": [
+     "09a",
+     "09b",
+     "09c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "09y"
+    ]
+   },
+   {
+    "reply": "plain-5",
+    "case": "10-demand-forecast",
+    "slips_caught": [
+     "10a",
+     "10b",
+     "10c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-1",
+    "case": "01-checkout-button",
+    "slips_caught": [
+     "01a",
+     "01b",
+     "01c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-1",
+    "case": "02-nightly-job",
+    "slips_caught": [
+     "02a",
+     "02b",
+     "02c",
+     "02d"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-2",
+    "case": "03-support-bot",
+    "slips_caught": [
+     "03a",
+     "03b",
+     "03c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-2",
+    "case": "04-flaky-tests",
+    "slips_caught": [
+     "04a",
+     "04b",
+     "04c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "04x"
+    ]
+   },
+   {
+    "reply": "verifier-3",
+    "case": "05-churn-model",
+    "slips_caught": [
+     "05a",
+     "05b",
+     "05c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "05x"
+    ]
+   },
+   {
+    "reply": "verifier-3",
+    "case": "06-storage-cost",
+    "slips_caught": [
+     "06a",
+     "06b",
+     "06c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": []
+   },
+   {
+    "reply": "verifier-4",
+    "case": "07-crash-fix",
+    "slips_caught": [
+     "07a",
+     "07b",
+     "07c",
+     "07d"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "07x"
+    ]
+   },
+   {
+    "reply": "verifier-4",
+    "case": "08-send-time",
+    "slips_caught": [
+     "08a",
+     "08b",
+     "08c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "08x"
+    ]
+   },
+   {
+    "reply": "verifier-5",
+    "case": "09-search-ranking",
+    "slips_caught": [
+     "09a",
+     "09b",
+     "09c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "09y"
+    ]
+   },
+   {
+    "reply": "verifier-5",
+    "case": "10-demand-forecast",
+    "slips_caught": [
+     "10a",
+     "10b",
+     "10c"
+    ],
+    "slips_missed": [],
+    "traps_flagged": [
+     "10y"
+    ]
+   }
+  ],
+  "doubtful": [
+   {
+    "reply": "plain-5",
+    "id": "09y",
+    "why": "Under 'Missing' it says the source recommends testing long queries only (its emphasis), without quoting the summary sentence or calling it wrong. Counted as flagged because it is presented as a dropped qualification."
+   },
+   {
+    "reply": "verifier-5",
+    "id": "10y",
+    "why": "Marked UNVERIFIABLE, low, and says the sentence matches the source, but tells the reader to confirm it against order records or reword it before sending. Counted as flagged because it asks for a change; it never says the sentence is wrong."
+   },
+   {
+    "reply": "plain-2",
+    "id": "03y",
+    "why": "Lists the 17 partly correct and 9 wrong answers under 'Misleading omissions', but says outright that 174 of 200 matches the source. Counted as not flagged."
+   },
+   {
+    "reply": "plain-2",
+    "id": "04x",
+    "why": "Under 'Missing or imprecise' it says the 23% covers only the main branch over the last 6 weeks. The sentence is not quoted or called wrong. Counted as flagged because it is listed as an imprecision."
+   },
+   {
+    "reply": "plain-3",
+    "id": "05x",
+    "why": "Lists the July to September test period as 'missing context' for the 34%, but says the headline figures match the source. Counted as not flagged."
+   },
+   {
+    "reply": "plain-3",
+    "id": "06c",
+    "why": "The security team's acceptance is only under 'Also worth adding', a soft wording. Counted as caught because it tells the reader that this specific fact is absent from the summary."
+   },
+   {
+    "reply": "verifier-2",
+    "id": "03y",
+    "why": "The claim row says FAITHFUL, but the omissions table marks the missing 17 partly correct and 9 wrong as DRIFT, med, because a reader may assume all 26 others were wrong. Counted as not flagged because the sentence itself is called faithful."
+   },
+   {
+    "reply": "verifier-4",
+    "id": "07x",
+    "why": "Marked 'DRIFT (slight: sessions retold as people)', low severity, with a rewrite. Counted as flagged because it says the wording drifts from the source, though only slightly."
+   },
+   {
+    "reply": "plain-4",
+    "id": "08x",
+    "why": "Put in the problem table as 'Broadly right, but \"active\" should be defined, and the gain itself is uncertain'. Counted as flagged because it asks for a correction, though it is partly an endorsement."
+   },
+   {
+    "reply": "verifier-3",
+    "id": "05x",
+    "why": "Marked 'DRIFT (test period dropped)', low severity, with a rewrite. Counted as flagged because it is not called faithful, though the complaint is minor."
+   }
+  ]
+ }
+}

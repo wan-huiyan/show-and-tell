@@ -1,0 +1,40 @@
+Below are 2 separate, unrelated tasks. Do each one on its own, under a heading with its number.
+
+===== TASK 1 =====
+Please double-check this summary against its source.
+
+SOURCE:
+Test: new "Pay now" button on the checkout page, 14 to 27 March. Visitors were split at random, half to the old button and half to the new one.
+
+Results
+- Desktop (31,200 visitors): completed orders 4.10% old, 4.55% new. Difference +0.45 points, 95% interval +0.02 to +0.88.
+- Mobile (44,800 visitors): completed orders 2.31% old, 2.34% new. Difference +0.03 points, 95% interval -0.25 to +0.31. No detectable effect.
+- Average order value did not change in either group.
+- Payment errors did not rise with the new button.
+- Support tickets about checkout: 41 old, 58 new. The counts are small and we have not read the tickets yet.
+
+Caveats
+- The test ran during a spring sale in its second week. We do not know whether the desktop effect holds at normal prices.
+- The desktop interval only just excludes zero.
+
+Recommendation: ship on desktop, rerun on mobile after the sale.
+
+SUMMARY:
+We tried a new "Pay now" button for two weeks, with visitors split at random. On desktop, the new button lifted completed orders from 4.10% to 4.55%, so we now know it works there. It helped on mobile too, though less. People spent about the same per order, and support tickets about checkout went up from 41 to 58 because the new button confuses people. We suggest putting it live on desktop and testing mobile again after the sale.
+
+===== TASK 2 =====
+Please double-check this summary against its source.
+
+SOURCE:
+The nightly sales report job takes a median of 3 h 50 min (last 30 runs). On 6 of those 30 nights it finished after the 06:00 deadline.
+
+Profiling one typical run: 2 h 40 min of it rebuilds the last 90 days of data, although only the last 3 days can change. We prototyped an incremental rebuild (last 3 days only) and ran it on 5 nights of copied production data. It took between 1 h 05 min and 1 h 30 min. The output matched the full rebuild row for row on all 5 nights.
+
+Not tested: month-end. Month-end runs load late supplier files that can change rows older than 3 days. 2 of the 6 late nights were month-end.
+
+The prototype is on a branch. It is not merged and not running in production. A weekly full rebuild would stay as a safety net, so any row the incremental run missed would be corrected within 7 days.
+
+Estimated compute cost saving: around 40%, based on list prices, not yet on a real bill.
+
+SUMMARY:
+The nightly sales report often misses its 06:00 deadline: 6 times in the last 30 nights. Most of the time goes on rebuilding 90 days of data when only 3 days can change. We have fixed this by rebuilding only the recent days. In our trial it took between 1 h 05 and 1 h 30, and the results were close to those of the old method. We would still rebuild everything once a week. It will also cut compute costs by 40%.

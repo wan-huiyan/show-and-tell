@@ -1,0 +1,39 @@
+Below are 2 separate, unrelated tasks. Do each one on its own, under a heading with its number.
+
+===== TASK 1 =====
+Please double-check this summary against its source.
+
+SOURCE:
+Four-week pilot of an answering assistant on the help page, English-language chats only.
+
+- 2,140 chats reached the assistant. 1,305 (61%) ended without a handover to a person.
+- "Ended without handover" includes people who left the chat. We cannot yet tell how many of them got their answer.
+- We hand-checked a random sample of 200 assistant answers: 174 were correct, 17 partly correct, 9 wrong.
+- Of the 9 wrong answers, 7 were about refunds. None led to money being paid out wrongly, because refunds need a person's approval.
+- Customer rating after chats that stayed with the assistant: 3.9 out of 5 (n=212 ratings). After chats with a person: 4.3 (n=388).
+- Median time to first reply fell from 6 minutes to 5 seconds.
+- Staff time saved has not been measured.
+
+Next step proposed: keep the pilot running, route refund questions straight to a person, measure whether people who leave come back within 48 hours.
+
+SUMMARY:
+In a four-week trial, our help-page assistant solved 61% of chats on its own. We checked a sample of 200 answers and 174 were fully correct. Refunds were the weak spot, with most of the wrong answers. The typical first reply now arrives in about 5 seconds instead of 6 minutes, and this is saving the team a lot of time. Customers rated the assistant 3.9 out of 5. We propose to keep the trial going and send refund questions straight to a person.
+
+===== TASK 2 =====
+Please double-check this summary against its source.
+
+SOURCE:
+Over the last 6 weeks, 23% of failed builds on the main branch passed when rerun with no code change. We call a test "flaky" if it did this at least twice.
+
+We found 31 flaky tests. 19 of them are in the payments folder. 12 of those 19 wait a fixed 2 seconds for a background job and fail when the build machine is busy.
+
+Change made on 2 May: in those 12 tests we replaced the fixed wait with a check that the job has finished. In the 9 days since, none of the 12 has failed. Before the change they failed about 4 times a week in total.
+
+The other 19 flaky tests are unchanged. We have not found a cause for 8 of them.
+
+No flaky failure we examined hid a real defect. We examined 40 of the roughly 160 flaky failures.
+
+Build time did not change.
+
+SUMMARY:
+Almost a quarter of our failed builds were false alarms: they passed on a second try. We found 31 unreliable tests. Most of them waited a fixed two seconds and broke when the machine was busy. We rewrote 12 of them to wait for the work to finish, and that has solved the problem for them for good. We also checked and these false alarms never hid a real bug.
