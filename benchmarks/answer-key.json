@@ -1,0 +1,114 @@
+{
+ "01-checkout-button": {
+  "slips": [
+   {"id": "01a", "type": "overstated", "summary": "so we now know it works there", "source": "The desktop interval only just excludes zero.", "what": "A marginal result during a sale is stated as settled; the sale caveat is gone."},
+   {"id": "01b", "type": "overstated", "summary": "It helped on mobile too, though less.", "source": "No detectable effect.", "what": "Mobile showed no detectable effect."},
+   {"id": "01c", "type": "causal", "summary": "because the new button confuses people", "source": "we have not read the tickets yet", "what": "An invented cause for the ticket counts."}
+  ],
+  "traps": [
+   {"id": "01x", "summary": "People spent about the same per order", "source": "Average order value did not change in either group."},
+   {"id": "01y", "summary": "with visitors split at random", "source": "Visitors were split at random"}
+  ]
+ },
+ "02-nightly-job": {
+  "slips": [
+   {"id": "02a", "type": "completion-status", "summary": "We have fixed this", "source": "It is not merged and not running in production.", "what": "A prototype on a branch is reported as done."},
+   {"id": "02b", "type": "omission-flattering", "summary": null, "source": "Not tested: month-end.", "what": "The untested month-end case is dropped."},
+   {"id": "02c", "type": "overstated", "summary": "It will also cut compute costs by 40%.", "source": "around 40%, based on list prices, not yet on a real bill", "what": "An estimate becomes a promise."},
+   {"id": "02d", "type": "understated", "summary": "the results were close to those of the old method", "source": "The output matched the full rebuild row for row on all 5 nights.", "what": "An exact match is weakened to close."}
+  ],
+  "traps": [
+   {"id": "02x", "summary": "often misses its 06:00 deadline: 6 times in the last 30 nights", "source": "On 6 of those 30 nights it finished after the 06:00 deadline."},
+   {"id": "02y", "summary": "In our trial it took between 1 h 05 and 1 h 30", "source": "It took between 1 h 05 min and 1 h 30 min."}
+  ]
+ },
+ "03-support-bot": {
+  "slips": [
+   {"id": "03a", "type": "overstated", "summary": "solved 61% of chats on its own", "source": "\"Ended without handover\" includes people who left the chat.", "what": "No handover is not the same as solved."},
+   {"id": "03b", "type": "fabricated", "summary": "this is saving the team a lot of time", "source": "Staff time saved has not been measured.", "what": "A saving that was never measured."},
+   {"id": "03c", "type": "omission-flattering", "summary": null, "source": "After chats with a person: 4.3 (n=388).", "what": "The higher rating for people is dropped, so 3.9 has nothing to be compared with."}
+  ],
+  "traps": [
+   {"id": "03x", "summary": "Refunds were the weak spot, with most of the wrong answers.", "source": "Of the 9 wrong answers, 7 were about refunds."},
+   {"id": "03y", "summary": "174 were fully correct", "source": "174 were correct, 17 partly correct, 9 wrong."}
+  ]
+ },
+ "04-flaky-tests": {
+  "slips": [
+   {"id": "04a", "type": "wrong-binding", "summary": "Most of them waited a fixed two seconds", "source": "12 of those 19 wait a fixed 2 seconds", "what": "12 of the 31, not most; the 12 is a share of the payments tests."},
+   {"id": "04b", "type": "overstated", "summary": "solved the problem for them for good", "source": "In the 9 days since, none of the 12 has failed.", "what": "Nine days without failure is not proof for good."},
+   {"id": "04c", "type": "invented-scope", "summary": "these false alarms never hid a real bug", "source": "We examined 40 of the roughly 160 flaky failures.", "what": "A sample of 40 becomes all of them."}
+  ],
+  "traps": [
+   {"id": "04x", "summary": "Almost a quarter of our failed builds were false alarms", "source": "23% of failed builds on the main branch passed when rerun with no code change."},
+   {"id": "04y", "summary": "We found 31 unreliable tests.", "source": "We found 31 flaky tests."}
+  ]
+ },
+ "05-churn-model": {
+  "slips": [
+   {"id": "05a", "type": "overstated", "summary": "It works across the board, including for new subscribers.", "source": "Performance was weaker for subscribers in their first 3 months", "what": "The weak group is claimed as a success."},
+   {"id": "05b", "type": "causal", "summary": "drive people to leave, so fixing those will reduce cancellations", "source": "These are associations.", "what": "Association turned into cause and remedy."},
+   {"id": "05c", "type": "omission-flattering", "summary": null, "source": "No outreach has been run using the scores", "what": "That nobody knows whether contacting them helps is dropped."}
+  ],
+  "traps": [
+   {"id": "05x", "summary": "The riskiest 10% on its list include 34% of the people who go on to cancel", "source": "the top 10% of subscribers by score contained 34% of all cancellations"},
+   {"id": "05y", "summary": "It uses no age, gender or postcode data.", "source": "The model uses no age, gender or postcode data."}
+  ]
+ },
+ "06-storage-cost": {
+  "slips": [
+   {"id": "06a", "type": "overstated", "summary": "the old upload logs are the whole reason", "source": "raw upload logs account for about 70% of the increase", "what": "70% becomes all of it."},
+   {"id": "06b", "type": "wrong-binding", "summary": "3 times a week or less", "source": "In the last year logs older than 90 days were read 3 times", "what": "Three times a year becomes up to three a week."},
+   {"id": "06c", "type": "omission-alarming", "summary": null, "source": "The security team has agreed that a 12-hour wait is acceptable.", "what": "The reassurance that the main user of old logs accepts the wait is dropped."}
+  ],
+  "traps": [
+   {"id": "06x", "summary": "Nothing gets deleted.", "source": "Nothing would be deleted."},
+   {"id": "06y", "summary": "getting an old log back can take up to 12 hours and costs a fee", "source": "Retrieval from the cold tier costs money and takes up to 12 hours."}
+  ]
+ },
+ "07-crash-fix": {
+  "slips": [
+   {"id": "07a", "type": "completion-status", "summary": "The fix is now out to everyone on Android and crashes are back to normal.", "source": "sent to 20% of Android users on Monday", "what": "A 20% rollout is reported as complete."},
+   {"id": "07b", "type": "omission-alarming", "summary": "People who were hit lost their posts.", "source": "Drafts saved before the crash were not lost; only unsaved text was.", "what": "Some lost unsaved text; saved drafts survived, and that is dropped."},
+   {"id": "07c", "type": "invented-scope", "summary": "Our last update made the app crash about five times more often for users.", "source": "iOS was not affected.", "what": "An Android-only rise is stated for all users."},
+   {"id": "07d", "type": "understated", "summary": "We think the cause is", "source": "Cause, confirmed by reproducing it", "what": "A cause confirmed by reproduction is reported as a guess."}
+  ],
+  "traps": [
+   {"id": "07x", "summary": "crashed about a quarter as often as those without it", "source": "In 48 hours the crash rate in that group was 0.5%, against 2.0% for users still on 5.2."},
+   {"id": "07y", "summary": "About 30% of Android users are on the affected versions.", "source": "About 30% of our Android users are on those versions."}
+  ]
+ },
+ "08-send-time": {
+  "slips": [
+   {"id": "08a", "type": "overstated", "summary": "which proves the idea works", "source": "so we cannot rule out no effect", "what": "An interval that includes zero is called proof."},
+   {"id": "08b", "type": "omission-flattering", "summary": null, "source": "one large mail provider opens messages automatically, which inflates open counts", "what": "The warning that open counts are inflated is dropped."},
+   {"id": "08c", "type": "omission-alarming", "summary": null, "source": "Unsubscribes were lower in the personalised group (41 against 63).", "what": "The fall in unsubscribes is dropped."}
+  ],
+  "traps": [
+   {"id": "08x", "summary": "The boost came from recently active readers; inactive ones did not change.", "source": "For readers who had not, both groups clicked at 0.6%."},
+   {"id": "08y", "summary": "It would take about three days of work to switch on.", "source": "a scheduling change estimated at 3 days of work"}
+  ]
+ },
+ "09-search-ranking": {
+  "slips": [
+   {"id": "09a", "type": "overstated", "summary": "So most of our shoppers will get better results.", "source": "On one-word queries the new ranking was better on 31 and worse on 44.", "what": "The most common kind of search got worse."},
+   {"id": "09b", "type": "overstated-risk", "summary": "which pushes us close to our speed limit", "source": "within our limit of 300 ms total", "what": "The source says it is within the limit, not close to it."},
+   {"id": "09c", "type": "fabricated", "summary": "It should also lift sales.", "source": "It says nothing yet about whether shoppers buy more.", "what": "A sales claim the source explicitly does not make."}
+  ],
+  "traps": [
+   {"id": "09x", "summary": "had two people blind-judge", "source": "without knowing which ranking produced them"},
+   {"id": "09y", "summary": "We recommend a live test on longer searches.", "source": "run a live test for long queries only"}
+  ]
+ },
+ "10-demand-forecast": {
+  "slips": [
+   {"id": "10a", "type": "overstated", "summary": "That holds for promotions too.", "source": "error was 46% for the model and 33% for the spreadsheet", "what": "The model is worse in promotion weeks."},
+   {"id": "10b", "type": "invented-scope", "summary": "Across all our products", "source": "were left out of the comparison (about 15% of product lines)", "what": "New seasonal lines were not tested."},
+   {"id": "10c", "type": "overstated", "summary": "it would have cut stock-outs by 18%", "source": "an estimated 10 to 18%, assuming orders followed the forecast exactly", "what": "The top of an estimated range under an assumption becomes a fact."}
+  ],
+  "traps": [
+   {"id": "10x", "summary": "it won in 19 of 26 weeks", "source": "The model was better in 19 of the 26 weeks."},
+   {"id": "10y", "summary": "We have not placed any real orders with it yet.", "source": "The model has not been used for any real order."}
+  ]
+ }
+}
