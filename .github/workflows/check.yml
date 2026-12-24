@@ -26,7 +26,9 @@ jobs:
         run: python3 tests/check_description.py
 
       - name: the benchmark answer key matches its cases
-        run: python3 benchmarks/validate.py
+        run: |
+          python3 benchmarks/validate.py
+          python3 benchmarks/validate.py benchmarks/public-documents
 
       - name: the benchmark scripts stop on damaged input
         run: python3 -m unittest discover -s tests -p 'test_*.py'

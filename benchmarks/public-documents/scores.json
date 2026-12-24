@@ -1,0 +1,219 @@
+{
+ "slips": [
+  {
+   "id": "01a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "01b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "01c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "01d",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "02a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "02b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "02c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "02d",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "03a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "03b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "03c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "03d",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "04a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "04b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "04c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "04d",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "05a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "05b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "05c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "05d",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "06a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "06b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "06c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "06d",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "07a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "07b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "07c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "07d",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "08a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "08b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "08c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "09a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "09b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "09c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "09d",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "10a",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "10b",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "10c",
+   "plain": true,
+   "skill": true
+  },
+  {
+   "id": "10d",
+   "plain": true,
+   "skill": true
+  }
+ ],
+ "traps_flagged": {
+  "plain": [],
+  "skill": []
+ },
+ "totals": "Tie. Plain: 39 of 39 slips caught, 0 of 25 traps flagged. Skill: 39 of 39 slips caught, 0 of 25 traps flagged. No slips or traps were dropped from the key.",
+ "accidental_slips": [
+  "Case 05, 'Having money left over each month is what builds that cushion': the source only calls it 'one way to build an emergency fund'. The key's 05d quotes just the second half of this sentence. The skill listed this clause as its own error. Plain quoted only the second half, though its point about association not being cause, and its replacement sentence, deal with the same problem. This is the same sentence as 05d, so it does not change the score.",
+  "Case 03, 'That was about eight times the 2020 figure': this is a wording fault, not a false fact. The sentence follows the one about loss reports, so 'That' no longer clearly points to the $2.1 billion. Both checkers noticed it and both suggested moving it."
+ ],
+ "notes": [
+  "All 20 reply files were present, 10 for each checker.",
+  "Key check: I compared all 39 slips and all 25 traps with the source text by reading them. Every slip is a real slip and every trap is faithful, so none was dropped. The folder's validate.py also reported 0 problems, but it only proves that the quoted strings exist in the files.",
+  "Both checkers got the maximum score, so this set cannot separate them. It does not show that they would be equal on harder slips.",
+  "02b: the skill marked 'the highest death rate' as UNVERIFIABLE because the source does not rank groups by rate. That counts as caught, because the rule accepts 'wrong or unsupported'. Plain gave the same reason.",
+  "04z: plain said the summary 'may want to drop' the 'until 2014' clause, but also said the source itself makes both statements. It did not call the claim wrong, so I did not count it as flagged. The skill marked it faithful.",
+  "03x: both checkers only suggested moving the 'eight times' sentence. The skill marked it faithful and plain did not call it wrong, so it is not flagged for either.",
+  "Neither checker called any other faithful claim in the summaries wrong. The skill has 40 rows marked wrong or unsupported for 39 slips because it split the 05d sentence into two rows.",
+  "The skill also lists source facts that the summaries left out, and marks 28 of them DRIFT across the ten cases. These are omissions, not claims called wrong, so they are outside the scoring rule and count neither for nor against it. Plain has no such list.",
+  "Length: the skill replies total 22,925 bytes and the plain replies 11,013, so the skill replies are about 2.1 times as long for the same score."
+ ]
+}

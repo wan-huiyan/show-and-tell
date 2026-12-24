@@ -2,7 +2,9 @@
 
 **Result, 23 December 2026: a tie. The verifier did not beat the plain prompt.**
 
-The run used the prompt as it was on that day. Its wording was changed on 24 December 2026 (version 2.6.0, so that it can check any summary) and it has not been re-run. The prompts that were sent are saved in `results/`.
+A second test on 24 December 2026, with ten real public documents and the 2.6.0 wording, was [also a tie](public-documents/).
+
+The run below used the prompt as it was on 23 December, before 2.6.0 changed its wording so that it can check any summary. The prompts that were sent are saved in `results/`.
 
 | Checker | Slips caught, of 32 | Harmless sentences flagged, of 20 |
 |---|---|---|

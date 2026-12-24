@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that the answer key still matches the cases.
+"""Check that the answer key still matches the cases: validate.py [folder], this folder by default.
 
 Exit 0 = every planted slip and trap quotes text that is really there.
 Exit 1 = a mismatch. Exit 2 = could not check (nothing to read, or unreadable).
@@ -63,4 +63,4 @@ def check(key, cases):
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE))

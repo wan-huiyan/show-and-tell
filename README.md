@@ -84,7 +84,7 @@ No page to build. Give it the source and the summary, whoever wrote it:
 >
 > **Claude:** *runs the fact-verifier prompt over the two texts and lists the claims that drifted, the claims with no basis, and what was left out. If either text is missing or cut off it says it could not check.*
 
-In [our test](benchmarks/) of this prompt's earlier wording, a plain "please double-check this summary against its source" caught just as many slips.
+In [our tests](benchmarks/) a plain "please double-check this summary against its source" caught just as many slips: 32 of 32 on invented texts, and 39 of 39 on [ten real public documents](benchmarks/public-documents/).
 
 ---
 
@@ -156,7 +156,7 @@ We ran the skill against its own ethos: one real, number-heavy finding, explaine
 
 Finding (a pilot, not a proof): careful prompting is already good. The skill's *first draft* shipped two subtle number drifts a plain prompt didn't (a stat bound to the wrong sub-group; an invented "per-session" scope). The bundled fact-verifier caught both — which is the point: writing the metaphor is itself where a number drifts, and the verifier is what catches it. On this input the skill as a whole *matched* careful prompting; it did not beat it.
 
-A larger test used ten invented source and summary pairs with 32 planted slips ([`benchmarks/`](benchmarks/)). **It was a tie:** a plain "please double-check this summary against its source" caught all 32, and so did the fact-verifier, which also flagged more sentences that were fine (5 or 6 of 20, against 3). What the skill adds is that the check always runs and always looks for what was left out, not that it finds more.
+A larger test used ten invented source and summary pairs with 32 planted slips ([`benchmarks/`](benchmarks/)). **It was a tie:** a plain "please double-check this summary against its source" caught all 32, and so did the fact-verifier, which also flagged more sentences that were fine (5 or 6 of 20, against 3). A second test on [ten real public documents](benchmarks/public-documents/) with 39 planted slips was a tie too: both caught all 39 and flagged no true sentence. What the skill adds is that the check always runs and always looks for what was left out, not that it finds more.
 
 ---
 
@@ -208,7 +208,7 @@ Honesty box for the skill itself (of course it has one):
 
 ## 📜 Version History
 
-- **v2.6.0** (2026-12-24) — **check a summary the skill did not write.** New mode in `SKILL.md`, three trigger phrases in the description, and the fact-verifier prompt no longer assumes the text is a show-and-tell report. It now also stops when the text to check is missing or cut off. The benchmark has not been re-run with the new wording.
+- **v2.6.0** (2026-12-24) — **check a summary the skill did not write.** New mode in `SKILL.md`, three trigger phrases in the description, and the fact-verifier prompt no longer assumes the text is a show-and-tell report. It now also stops when the text to check is missing or cut off. With the new wording it tied with a plain request again, on [ten real public documents](benchmarks/public-documents/).
 
 - **v2.5.1** (2026-12-23) — **the skill description was over the 1,024-character limit** (1,516). It is now shorter and keeps the same trigger phrases; nothing else in the skill changed. The README lists the plugin install first. New: a `benchmarks/` folder with ten invented source and summary pairs, planted slips and an answer key, **not run yet**, and two CI checks (description length, answer key matches the cases).
 
