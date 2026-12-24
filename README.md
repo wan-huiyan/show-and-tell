@@ -76,6 +76,18 @@ It also fires on phrases like *"make this readable,"* *"so my team can understan
 
 ---
 
+## 🔎 Check a summary you already have
+
+No page to build. Give it the source and the summary, whoever wrote it:
+
+> **You:** "Check this summary against the source." (or "Does this recap overstate anything?" / "What did this write-up leave out?")
+>
+> **Claude:** *runs the fact-verifier prompt over the two texts and lists the claims that drifted, the claims with no basis, and what was left out. If either text is missing or cut off it says it could not check.*
+
+In [our test](benchmarks/) of this prompt's earlier wording, a plain "please double-check this summary against its source" caught just as many slips.
+
+---
+
 ## 📦 Installation
 
 **Plugin install (Claude Code marketplace):**
@@ -195,6 +207,8 @@ Honesty box for the skill itself (of course it has one):
 ---
 
 ## 📜 Version History
+
+- **v2.6.0** (2026-12-24) — **check a summary the skill did not write.** New mode in `SKILL.md`, three trigger phrases in the description, and the fact-verifier prompt no longer assumes the text is a show-and-tell report. It now also stops when the text to check is missing or cut off. The benchmark has not been re-run with the new wording.
 
 - **v2.5.1** (2026-12-23) — **the skill description was over the 1,024-character limit** (1,516). It is now shorter and keeps the same trigger phrases; nothing else in the skill changed. The README lists the plugin install first. New: a `benchmarks/` folder with ten invented source and summary pairs, planted slips and an answer key, **not run yet**, and two CI checks (description length, answer key matches the cases).
 

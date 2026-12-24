@@ -1,20 +1,20 @@
 ---
 name: show-and-tell
 description: >
-  Turn technical findings, an analysis, a code or research session outcome, or a jargon-heavy
-  document into a plain-English, self-contained HTML explainer that a non-technical or busy
-  stakeholder can follow and trust: one everyday metaphor, a picture per finding, real numbers, a
-  limits box, and a fact-verifier that checks it against the source. Arcade/pixel look. Use WHENEVER
-  the user wants technical work explained in plain English, a pretty or shareable report, one-pager
-  or recap, an investigation or session summarized "so my boss/team/client can understand it",
-  jargon results translated for a lay audience, or an explainer, writeup or "make this readable" of
-  findings, even if they don't say "HTML". Also turns an existing analysis doc or markdown report
-  into a friendly visual explainer. Prefer it over a plain markdown summary when the audience is
-  non-expert or the user says "pretty", "plain English", "for my boss", "easy to understand" or
-  "report".
+  Turn technical findings, an analysis, a code or research session, or a jargon-heavy
+  document into a plain-English, self-contained HTML explainer a non-technical or busy stakeholder
+  can follow and trust: one metaphor, a picture per finding, real numbers, limits box, fact
+  check. Arcade/pixel look. Use WHENEVER the user wants technical work explained in plain English,
+  a pretty or shareable report, one-pager or recap, an investigation or session summarized "so my
+  boss/team/client can understand it", jargon results translated for a lay audience, or an explainer, writeup
+  or "make this readable" of findings, even without "HTML". Also turns an analysis doc or markdown
+  report into a visual explainer. Prefer it over a markdown summary when the audience is non-expert
+  or the user says "pretty", "plain English", "for my boss", "easy to understand" or "report". Also
+  checks a summary it did not write: "check this summary against the source", "does this recap
+  overstate anything?", "what did this write-up leave out?"
 author: Claude Code
-version: 2.5.1
-date: 2026-12-23
+version: 2.6.0
+date: 2026-12-24
 ---
 
 # show-and-tell — plain-English explainer reports 🎪
@@ -24,6 +24,24 @@ the kind of report someone forwards to their boss and the boss actually reads. T
 `assets/template.html` (a complete, rendering reference you copy and re-bind). This file is the *why*,
 so you don't just fill a template — you make the judgment calls that separate a real explainer from a
 prettied-up jargon dump.
+
+## Check a summary against its source (nothing to build)
+
+Use this when the user already has a summary, recap, email, slide or write-up, whoever wrote it, and asks
+whether it matches what it summarises: "check this summary against the source", "does this recap overstate
+anything?", "what did this write-up leave out?" Do not build a page, and do not rewrite the text unless asked.
+
+1. **Get both texts whole:** the source and the summary. If either is missing, empty, cut off or cannot be
+   opened, answer `CANNOT VERIFY`, say which one and why, and stop. Never give a verdict on part of a source.
+2. **Run the dispatch prompt in `references/fact-verifier.md`** in a separate subagent that did not write the
+   summary, with the full source and the full summary pasted in. If it claims something is finished (merged,
+   fixed, deleted), fill in where the real state can be checked. If you cannot start a subagent, follow the
+   prompt yourself and say that no second reader checked it.
+3. **Report what it found:** the verdict first, then each drifted, unsupported or unverifiable claim with its
+   quote and the exact wording change, then the material facts the summary left out and whether each omission
+   makes it read better or worse than the source. Say when a line looks surprising but the source supports it.
+
+The rest of this file is about building a report.
 
 ## What you're making (and for whom)
 A **dual-audience** artifact. The non-expert reads the big text + the metaphor and leaves understanding
