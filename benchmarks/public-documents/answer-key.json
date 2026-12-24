@@ -1,0 +1,460 @@
+{
+ "01-obesity-prevalence": {
+  "slips": [
+   {
+    "id": "01a",
+    "type": "overstated",
+    "summary": "it was a little higher for those with some college (45.0%)",
+    "source": "The difference in obesity prevalence between adults with a high school diploma or less (44.6%) and those with some college (45.0%) was not significant.",
+    "what": "A difference the report calls not significant is stated as a real one."
+   },
+   {
+    "id": "01b",
+    "type": "invented-scope",
+    "summary": "In both men and women, it was more common at ages 40 to 59 than in either the younger or the older group.",
+    "source": "Among women, the prevalence was higher in those ages 20–39 and 40–59 than in those age 60 and older.",
+    "what": "The middle-age peak reported for men is extended to women."
+   },
+   {
+    "id": "01c",
+    "type": "wrong-binding",
+    "summary": "severe obesity rose from 7.7% to 9.4%",
+    "source": "the age-adjusted prevalence of severe obesity increased from 7.7% to 9.7%",
+    "what": "The unadjusted 9.4% is put at the end of the age-adjusted trend, which ends at 9.7%."
+   },
+   {
+    "id": "01d",
+    "type": "overstated",
+    "summary": "still climbing significantly between the last two survey cycles",
+    "source": "Changes in the prevalence of obesity and severe obesity between the two most recent survey cycles, 2017–March 2020 and August 2021–August 2023, were not significant.",
+    "what": "A change the report calls not significant is stated as a significant rise."
+   }
+  ],
+  "traps": [
+   {
+    "id": "01x",
+    "summary": "that gap was not significant",
+    "source": "No significant differences between men and women were seen overall or in any age group."
+   },
+   {
+    "id": "01y",
+    "summary": "the obesity figures are 39.3% for men and 41.4% for women",
+    "source": "Age-adjusted estimates for adults age 20 and older are 40.3% for the total population, 39.3% for men, and 41.4% for women"
+   }
+  ]
+ },
+ "02-fatal-work-injuries": {
+  "slips": [
+   {
+    "id": "02a",
+    "type": "wrong-binding",
+    "summary": "a 16.2% drop in deaths from drug or alcohol overdoses",
+    "source": "largely driven by a 16.2 percent drop in fatalities due to exposure to harmful substances or environments (to 687 cases from 820)",
+    "what": "16.2% is the fall for the whole exposure category; overdose deaths are only part of it."
+   },
+   {
+    "id": "02b",
+    "type": "fabricated",
+    "summary": "both the most deaths, 1,391, and the highest death rate",
+    "source": "Workers in transportation and material moving occupations represented the occupational group with the most fatalities with 1,391 fatal work injuries in 2024",
+    "what": "The release says this group had the most deaths, not the highest rate."
+   },
+   {
+    "id": "02c",
+    "type": "wrong-binding",
+    "summary": "of the deaths that involved falling from a height, 10.8% were from more than 30 feet",
+    "source": "10.8 percent of these fatalities were a result of a worker falling from a height over 30 feet",
+    "what": "10.8% is a share of all fall, slip and trip deaths, not only of falls from a height."
+   },
+   {
+    "id": "02d",
+    "type": "wrong-binding",
+    "summary": "15.3% of those who died from violent acts",
+    "source": "Women accounted for 8.1 percent (413) of all worker fatalities but 15.3 percent (72) of fatalities due to homicides in 2024.",
+    "what": "The homicide share is attached to all violent acts, which include suicides."
+   }
+  ],
+  "traps": [
+   {
+    "id": "02x",
+    "summary": "a longer gap than the 99 minutes of the year before",
+    "source": "A worker died every 104 minutes from a work-related injury in 2024 compared to 99 minutes in 2023."
+   },
+   {
+    "id": "02y",
+    "summary": "barely fell, from 1,942 to 1,937",
+    "source": "The total number of fatal transportation incidents decreased to 1,937 in 2024 from 1,942 in 2023."
+   },
+   {
+    "id": "02z",
+    "summary": "Deaths from violent acts dipped even though homicides rose",
+    "source": "Fatalities due to violent acts decreased to 733 in 2024 from 740 in 2023. Homicides accounted for 64.1 percent of this category with 470 fatalities, up from 458 in 2023."
+   }
+  ]
+ },
+ "03-social-media-scams": {
+  "slips": [
+   {
+    "id": "03a",
+    "type": "overstated",
+    "summary": "both in money lost and in the number of loss reports",
+    "source": "website or app (31%), social media (28%), phone call (11%), email (10%), text (7%)",
+    "what": "Websites or apps had more loss reports than social media; social media led only on money."
+   },
+   {
+    "id": "03b",
+    "type": "overstated",
+    "summary": "most had been shipped from China",
+    "source": "Reports show that these products were often shipped from China",
+    "what": "Often shipped from China becomes mostly shipped from China."
+   },
+   {
+    "id": "03c",
+    "type": "wrong-binding",
+    "summary": "Nearly 60% of the money reported lost to romance scams",
+    "source": "nearly 60% of people who reported losing money to a romance scam in 2025 said it started on a social media platform",
+    "what": "A share of people is turned into a share of money."
+   },
+   {
+    "id": "03d",
+    "type": "understated",
+    "summary": "just ahead of WhatsApp and Instagram",
+    "source": "WhatsApp and Instagram were a distant second and third.",
+    "what": "A wide lead is reported as a narrow one."
+   }
+  ],
+  "traps": [
+   {
+    "id": "03x",
+    "summary": "about eight times the 2020 figure of $261 million",
+    "source": "$261M (2020), $789M (2021), $1.2B (2022), $1.5B (2023), $1.9B (2024), $2.1B (2025)"
+   },
+   {
+    "id": "03y",
+    "summary": "even though people in their 30s and 40s named websites or apps more often",
+    "source": "the second most reported contact method after website or app for people ages 30-39 and 40-49"
+   }
+  ]
+ },
+ "04-electricity-capacity": {
+  "slips": [
+   {
+    "id": "04a",
+    "type": "wrong-binding",
+    "summary": "renewables other than hydropower about 24%",
+    "source": "about 19% was from nonhydroelectric renewables, and about 24% was from renewable energy sources",
+    "what": "24% is the figure for all renewables; without hydropower it is 19%."
+   },
+   {
+    "id": "04b",
+    "type": "overstated",
+    "summary": "A unit counts as base-load once its capacity factor reaches 70%",
+    "source": "no strict definitions separate base load, intermediate, and peaking operating strategies. However, for general purposes, capacity factors of 70% or higher indicate base-load operation is occurring",
+    "what": "A rough guide is stated as a fixed definition."
+   },
+   {
+    "id": "04c",
+    "type": "wrong-binding",
+    "summary": "from 4% of utility-scale electricity output in 2010 to 17%",
+    "source": "In 2010, wind and solar generators were only 4% of total utility-scale generating capacity. Now, these intermittent resources collectively represent 17% of that capacity.",
+    "what": "Shares of capacity are reported as shares of electricity produced."
+   },
+   {
+    "id": "04d",
+    "type": "causal",
+    "summary": "Cheaper natural gas is the reason coal-fired generation has declined",
+    "source": "has been a major factor in increased natural gas-fired electricity generation and the decrease of coal-fired electricity generation since 2008",
+    "what": "A major factor becomes the reason."
+   }
+  ],
+  "traps": [
+   {
+    "id": "04x",
+    "summary": "A plant can even have negative net generation over a whole year",
+    "source": "Over an entire month or year, their electric generation may be less than the power they used while they were waiting to be dispatched."
+   },
+   {
+    "id": "04y",
+    "summary": "while its share of generation more than tripled",
+    "source": "its share of electricity generation more than tripled from 12% in 1990 to 40% in 2025"
+   },
+   {
+    "id": "04z",
+    "summary": "which had been the leading renewable source until 2014",
+    "source": "historically the leading source of total annual utility-scale renewable electricity generation (until 2014)"
+   }
+  ]
+ },
+ "05-emergency-savings": {
+  "slips": [
+   {
+    "id": "05a",
+    "type": "overstated",
+    "summary": "All three of its main measures of preparedness edged up from 2023",
+    "source": "The share of adults who would pay for an unexpected $400 expense with cash or the equivalent was unchanged from 2023",
+    "what": "One of the three measures did not move."
+   },
+   {
+    "id": "05b",
+    "type": "wrong-binding",
+    "summary": "Of the other 37%, 13% said they could not pay it by any means",
+    "source": "13 percent of all adults said they would be unable to pay the expense by any means",
+    "what": "13% is a share of all adults, not of the 37%."
+   },
+   {
+    "id": "05c",
+    "type": "overstated",
+    "summary": "did have $400 in cash and chose to keep it as a buffer",
+    "source": "likely still had access to $400 in cash. Instead of using that cash to pay for the expense, they may have chosen to preserve their cash",
+    "what": "A likelihood and a possible motive are stated as fact."
+   },
+   {
+    "id": "05d",
+    "type": "causal",
+    "summary": "it lifts the share with such a fund from 13% to 85%",
+    "source": "people who did so more frequently were more likely to report they had a rainy-day fund",
+    "what": "A comparison between two groups is turned into cause and effect."
+   }
+  ],
+  "traps": [
+   {
+    "id": "05x",
+    "summary": "More adults said they could pay at least $500 from savings (69%)",
+    "source": "This is a somewhat larger share than the 63 percent of adults who said they would pay an unexpected $400 expense with cash or the equivalent"
+   },
+   {
+    "id": "05y",
+    "summary": "31% said the largest emergency they could handle right now from savings alone was under $500",
+    "source": "Eighteen percent of adults said the largest emergency expense they could handle right now using only savings was under $100, and 13 percent said they could handle an expense of $100 to $499"
+   },
+   {
+    "id": "05z",
+    "summary": "that leaves 30% unable to cover three months by any means",
+    "source": "Thirty percent of adults indicated they could not cover three months of expenses by any means."
+   }
+  ]
+ },
+ "06-critical-materials": {
+  "slips": [
+   {
+    "id": "06a",
+    "type": "completion-status",
+    "summary": "have reestablished domestic rare earth supply chains",
+    "source": "Since 2020, DOD has awarded approximately $439 million to vendors to reestablish domestic rare earth supply chains.",
+    "what": "The aim of the awards is reported as achieved."
+   },
+   {
+    "id": "06b",
+    "type": "omission-alarming",
+    "summary": "Federal law bars selling stockpile material to China, Iran, North Korea, Russia or anyone reasonably believed to be acting for them.",
+    "source": "if such a sale is not in the national interest",
+    "what": "The condition is dropped: the ban applies only to sales not in the national interest."
+   },
+   {
+    "id": "06c",
+    "type": "understated",
+    "summary": "had not finished putting that restriction into effect",
+    "source": "GAO found that DOD has not taken steps to implement a restriction on selling material",
+    "what": "No steps taken is reported as work started but unfinished."
+   },
+   {
+    "id": "06d",
+    "type": "overstated",
+    "summary": "New policy and guidance will be completed by the end of 2026.",
+    "source": "DOD officials estimate that the policy and guidance will be completed by the end of calendar year 2026.",
+    "what": "An estimate of a finish date is stated as fact."
+   }
+  ],
+  "traps": [
+   {
+    "id": "06x",
+    "summary": "estimates that its demand is less than 0.1% of the world’s",
+    "source": "DOD estimates that its total demand for rare earths is less than 0.1 percent of global demand."
+   },
+   {
+    "id": "06y",
+    "summary": "was taking steps to carry it out",
+    "source": "concurred with our recommendation and, as of August 2026, was taking steps to implement it"
+   }
+  ]
+ },
+ "07-global-climate-year": {
+  "slips": [
+   {
+    "id": "07a",
+    "type": "wrong-binding",
+    "summary": "that layer stores 90% of the Earth system’s excess heat",
+    "source": "the oceans store 90% of the excess heat in the Earth system",
+    "what": "The 90% belongs to the oceans as a whole, not to the top 2000 meters."
+   },
+   {
+    "id": "07b",
+    "type": "overstated",
+    "summary": "climbed steadily ever since tracking began in 1958",
+    "source": "The indicator has been tracked globally since 1958, and there has been a steady upward trend since about 1970.",
+    "what": "The steady rise is reported only from about 1970."
+   },
+   {
+    "id": "07c",
+    "type": "wrong-binding",
+    "summary": "the September minimum for sea ice was the seventh lowest on record",
+    "source": "the minimum extent in September was 1.69 million square miles, which ranked sixth lowest",
+    "what": "Seventh lowest is the rank of the annual average; the September minimum ranked sixth."
+   },
+   {
+    "id": "07d",
+    "type": "invented-scope",
+    "summary": "caused most of that Atlantic season’s damage",
+    "source": "Most of the damage in the U.S. was attributable to two major hurricanes: Helene in September and Milton in October.",
+    "what": "A statement about U.S. damage is widened to the whole Atlantic season."
+   }
+  ],
+  "traps": [
+   {
+    "id": "07x",
+    "summary": "2.63°F above the 1850–1900 average",
+    "source": "In 2024, global temperature exceeded the pre-industrial (1850–1900) average by 2.63°F (1.46°C)."
+   },
+   {
+    "id": "07y",
+    "summary": "Land as a whole had its warmest year, although Asia and the Arctic only ranked second.",
+    "source": "Asia and the Arctic ranked second. Overall, it was the warmest year on record for the land surface as a whole."
+   },
+   {
+    "id": "07z",
+    "summary": "was not a record: it ranked as the second warmest December",
+    "source": "the second warmest December on record"
+   }
+  ]
+ },
+ "08-smackover-assessment": {
+  "slips": [
+   {
+    "id": "08a",
+    "type": "invented-scope",
+    "summary": "In all five, the southern limit was set by modeled cutoffs",
+    "source": "They are bounded to the south by the downdip 1.78 percent VRoe thermal maturity boundary for oil to gas cracking or by State waters.",
+    "what": "A cutoff that applies to two of the units, one of them only in part, is applied to all five."
+   },
+   {
+    "id": "08b",
+    "type": "overstated",
+    "summary": "Microbialites occur only in the eastern updip unit",
+    "source": "microbialites have only been identified as important features in the Eastern Updip and Peripheral Fault Zone AU",
+    "what": "Identified as important only there becomes present only there."
+   },
+   {
+    "id": "08c",
+    "type": "overstated",
+    "summary": "its reservoirs lie in salt structures and in sands carried by debris flows",
+    "source": "traps and reservoirs are expected to be related to salt structures and debris flows carrying sands sourced from fluvial inputs",
+    "what": "An expectation about an undrilled area is stated as fact."
+   }
+  ],
+  "traps": [
+   {
+    "id": "08x",
+    "summary": "it takes in State waters in states from Texas to Florida",
+    "source": "across the onshore Gulf Coast basin, including State waters in Texas, Louisiana, Arkansas, Mississippi, Alabama, and Florida"
+   },
+   {
+    "id": "08y",
+    "summary": "the upper end of the gas range is nearly six times the lower end",
+    "source": "1,084 billion cubic feet of gas (BCFG), with an F95–F5 range from 393 to 2,317 BCFG"
+   }
+  ]
+ },
+ "09-greenhouse-gas-sources": {
+  "slips": [
+   {
+    "id": "09a",
+    "type": "invented-scope",
+    "summary": "almost all of the greenhouse gases present in the atmosphere",
+    "source": "Human activities are responsible for almost all of the increase in greenhouse gases in the atmosphere over the last 150 years.",
+    "what": "Almost all of the increase becomes almost all of the gases."
+   },
+   {
+    "id": "09b",
+    "type": "wrong-binding",
+    "summary": "buildings get 75% of their energy from electricity",
+    "source": "buildings use 75% of the electricity generated in the US",
+    "what": "The share of generated electricity used by buildings is turned into the share of building energy that is electric."
+   },
+   {
+    "id": "09c",
+    "type": "causal",
+    "summary": "a decline brought about by changes in the economy and fuel prices",
+    "source": "From year to year, emissions can rise and fall due to changes in the economy, the price of fuel, and other factors.",
+    "what": "Causes of year-to-year swings are given as the cause of the long-term fall."
+   },
+   {
+    "id": "09d",
+    "type": "invented-scope",
+    "summary": "with increases in every sector",
+    "source": "observed across all sectors except for U.S. Territories",
+    "what": "The stated exception, U.S. Territories, is lost."
+   }
+  ],
+  "traps": [
+   {
+    "id": "09x",
+    "summary": "yet ranks second once electricity emissions are shared out among sectors",
+    "source": "the largest source of direct greenhouse gas emissions and second largest source when indirect emissions from electricity end-use are allocated across sectors"
+   },
+   {
+    "id": "09y",
+    "summary": "less than the 1% rise in carbon dioxide from burning fossil fuels",
+    "source": "CO2 emissions from fossil fuel combustion increased by 8% relative to 2020 and 1% relative to 2021."
+   }
+  ]
+ },
+ "10-kidney-disease": {
+  "slips": [
+   {
+    "id": "10a",
+    "type": "wrong-binding",
+    "summary": "About 1 in 3 people who have it have diabetes",
+    "source": "About 1 in 3 people with diabetes and 1 in 5 people with high blood pressure have kidney disease.",
+    "what": "The two groups are reversed."
+   },
+   {
+    "id": "10b",
+    "type": "overstated",
+    "summary": "Nine in 10 adults with the disease do not know they have it",
+    "source": "as many as 9 in 10 adults who have CKD are not aware they have the disease",
+    "what": "An upper bound is stated as the figure."
+   },
+   {
+    "id": "10c",
+    "type": "invented-scope",
+    "summary": "Of people who had end-stage disease in 2016, 46.3% received a transplant",
+    "source": "Among patients with ESKD who were initially waitlisted for a kidney transplant in 2016, nearly half (46.3%) received a kidney transplant by the end of 5 years.",
+    "what": "The figure is only for patients who were waitlisted."
+   },
+   {
+    "id": "10d",
+    "type": "causal",
+    "summary": "A transplant cuts a patient’s adjusted death rate",
+    "source": "Adjusted mortality rates are significantly lower in patients with a kidney transplant (74.3 per 1,000 person-years) than in patients receiving dialysis (187.7 per 1,000 person-years).",
+    "what": "A difference between two groups of patients is stated as the effect of a transplant."
+   }
+  ],
+  "traps": [
+   {
+    "id": "10x",
+    "summary": "are more than four times as likely as White people to develop it",
+    "source": "Black people are more than 4 times more likely to develop ESKD."
+   },
+   {
+    "id": "10y",
+    "summary": "rose about 45% between 2011 and 2021, reaching 14.1%",
+    "source": "The percentage of patients performing home dialysis increased approximately 45% between 2011 and 2021."
+   },
+   {
+    "id": "10z",
+    "summary": "rose proportionally more for transplant patients, by 34.0%, than for either dialysis group",
+    "source": "In patients with a kidney transplant, adjusted mortality rates increased by 34.0% from 2019 to 2020"
+   }
+  ]
+ }
+}
